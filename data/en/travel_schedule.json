@@ -1,12 +1,37 @@
 [
+  { "place": "Kota", "event": "", "date": "22 - 24\nNovember" },
+  { "place": "Bhawani Mandi", "event": "", "date": "25\nNovember" },
   {
-    "place": "Pune",
+    "place": "Mandsaur, Pipliya Mandi",
     "event": "",
-    "date": "12 - 14\nNovember"
+    "date": "26 - 27\nNovember"
   },
+  { "place": "Neemuch", "event": "", "date": "28 November\n(Morning)" },
+  { "place": "Bhilwara", "event": "", "date": "28 November\n(Evening)" },
+  { "place": "Jaipur", "event": "", "date": "29 - 30\nNovember" },
+  { "place": "Haridwar", "event": "", "date": "1 - 2\nDecember" },
+  { "place": "Gadaipur, Delhi", "event": "", "date": "3 December\n(Evening)" },
+  { "place": "Delhi", "event": "Mela", "date": "4 - 6\nDecember" },
+  { "place": "Gorakhpur", "event": "Travel", "date": "7\nDecember" },
+  { "place": "Gorakhpur", "event": "", "date": "8\nDecember" },
+  { "place": "Ayodhya", "event": "", "date": "9\nDecember" },
+  { "place": "Banaras", "event": "", "date": "10 - 12\nDecember" },
+  { "place": "Prayagraj", "event": "", "date": "13 - 14\nDecember" },
+  { "place": "Lucknow", "event": "", "date": "15 - 16\nDecember" },
+  { "place": "Kanpur", "event": "", "date": "17 - 18\nDecember" },
+  { "place": "", "event": "Travel", "date": "19\nDecember" },
+  { "place": "Jaipur", "event": "", "date": "20\nDecember" },
+  { "place": "Jaipur", "event": "", "date": "21\nDecember" },
+  { "place": "", "event": "Travel", "date": "22\nDecember" },
+  { "place": "Surat", "event": "", "date": "23 - 25\nDecember" },
+  { "place": "Ahmedabad", "event": "", "date": "26 - 28\nDecember" },
   {
-    "place": "Jaipur",
+    "place": "Udaysagar, Nashik, Mumbai",
     "event": "",
-    "date": "17\nNovember"
-  }
+    "date": "29 - 31\nDecember"
+  },
+  { "place": "Mumbai", "event": "Mela", "date": "1 - 3\nJanuary 2027" },
+  { "place": "Lonavala", "event": "Mela", "date": "4 - 5 January\n(Morning)" },
+  { "place": "Pimpri", "event": "", "date": "5 - 6\nJanuary 2027" },
+  { "place": "", "event": "Travel", "date": "7\nJanuary 2027" }
 ]
