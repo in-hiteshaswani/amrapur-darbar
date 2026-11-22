@@ -1,0 +1,94 @@
+1:"$Sreact.fragment"
+2:I[3704,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],""]
+3:I[6535,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"ViewportProvider"]
+4:I[2686,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+5:I[5244,[],""]
+6:I[3866,[],""]
+7:I[6831,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+9:I[6213,[],"OutletBoundary"]
+b:I[6213,[],"MetadataBoundary"]
+d:I[6213,[],"ViewportBoundary"]
+f:I[4835,[],""]
+:HL["/_next/static/media/388cf58c68f01c86-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/9781a6899c2d9862-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/a40b499ae980b7dc-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/css/59bbd0bf5e6d48ea.css","style"]
+:HL["/_next/static/css/9c1a9befb9896ce4.css","style"]
+0:{"P":null,"b":"gUatX8Rd0htQ_hnd2wPRS","p":"","c":["","article","swami-teoonram-parichay",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","swami-teoonram-parichay","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/59bbd0bf5e6d48ea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"name":"google","content":"notranslate"}],["$","meta",null,{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta",null,{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta",null,{"name":"apple-mobile-web-app-title","content":"Amrapur"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","$L2",null,{"strategy":"afterInteractive","src":"https://www.googletagmanager.com/gtag/js?id=G-94R8E50DE5"}],["$","$L2",null,{"id":"google-analytics","strategy":"afterInteractive","children":"\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-94R8E50DE5');\n        "}]]}],["$","body",null,{"className":"__className_1daeb3","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","div",null,{"className":"pageContent","children":["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L7",null,{}]]}]}]]}]]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","swami-teoonram-parichay","d"],["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9c1a9befb9896ce4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":"$La"}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","_dK4y3G3jyCGlup52QPdX",{"children":[["$","$Lb",null,{"children":"$Lc"}],["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]]}],false]],"m":"$undefined","G":["$f","$undefined"],"s":false,"S":true}
+10:I[3103,["698","static/chunks/698-bc51e0f76bb5e031.js","550","static/chunks/550-a5c7d2a6785d900c.js","225","static/chunks/app/article/%5Bslug%5D/page-b86a02cfdca7cfc4.js"],"default"]
+11:T2b09,**युगपुरुष आचार्य श्री 1008 सद्‌गुरु स्वामी टेऊँराम जी महाराज**
+
+आचार्य श्री सद्‌गुरु स्वामी टेऊँराम जी महाराज का जन्म सिन्ध प्रदेश, हैदराबाद जिले के खण्डू गाँव विक्रम सम्वत् 1944, सिन्धी चार तारीख, आषाढ़ शुक्ल पक्ष, षष्ठी तिथि, शनिवार का दिन, प्रातः 5 बजे फूलवंशी, क्षत्रिय कुल में हुआ था ! जैसे प्रभु श्री राम का जन्म सरियु नदी, भगवान श्री कृष्ण यमुना नदी के तट पर हुआ वैसे ही स्वामी जी का जन्म भी "सिन्धु नदी" के पावन तट पर हुआ था !
+
+स्वामी जी की **"माता श्री"** का नाम **कृष्णा देवी** और **"पिता श्री"** का नाम **श्री चेलाराम जी** था! माता कृष्णा देवी स्वामी जी को गोद में लेकर प्रतिदिन मीठे स्वर से **"शिवोऽहम्"** व **"राम नाम"** की लोरी सुनाती थी ! पण्डित जयराम जी ने स्वामी जी के ग्रह नक्षत्र देखकर भविष्यवाणी की कि **यह बालक होनहार होगा तथा अवतार के रूप में कहलायेगा** और फिर स्वामी का नाम **"टेऊँराम"** रखा !
+
+पिता चेलाराम जी ने ४-६ वर्ष की आयु में स्वामी जी को पाठशाला पढ़ने के लिए भेजा ! किन्तु पढ़ाई में मन नही लगा! तब स्वामी जी ने केवल एक **"ॐ"** अक्षर ही कंठरस्त किया ! स्वामी जी १३-१४ वर्ष के हुए ! तब दादा साईं आसूराम जी महाराज से नाम-दीक्षा प्राप्त कर भगवत भजन में लग गए !
+
+अवतारी महापुरुष सतगुरु स्वामी टेऊँराम जी महाराज ने अपना पंथ, ग्रन्थ, मंत्र एवं थाम अपने प्रचण्ड तप भक्ति ज्ञान के बल से बनाया!
+**पंथ** : श्री प्रेम प्रकाश पंथ
+**मंत्र** : सतनाम साक्षी
+**ग्रन्थ** : श्री प्रेम प्रकाश ग्रन्थ
+**धाम** : श्री अमरापुर धाम
+
+सतगुरु स्वामी टेऊँराम जी महाराज  ने सर्वप्रथम सिंध प्रदेश में रेत के रीले पर टण्डे आदम "अमरापुर दरबार" का निर्माण किया ! जिससे स्वामी जी को **डिब वाले सांई के नाम** से भी जाना जाता था !
+
+सतगुरु स्वामी टेऊँराम जी महाराज को सर्वप्रथम **"भगवान श्री लक्ष्मीनारायण"** के दर्शन हुए ! इसीलिए सभी प्रेम प्रकाश आश्रमों में इष्टदेव **"भगवान श्री लक्ष्मीनारायण"** की प्रतिमा विराजमान की गई है! सतगुरु स्वामी टेऊँराम जी महाराज के  द्वितीय पीठाधिश्वर स्वामी सर्वानन्द जी महाराज ने देश-विभाजन के पश्चात जयपुर में **"श्री अमरापुर दरबार"** का निर्माण करवाया ! जो आज श्री प्रेम प्रकाश आश्रम (मण्डल) का मुख्यालय है !
+
+श्री अमरापुर स्थान जयपुर में टण्डेआदम व खंडू गांव की रज ( मिट्टी) दर्शनार्थ रखी गयी हैं ! मंदिर के गर्भगृह में सतगुरु स्वामी टेऊँराम जी महाराज, स्वामी  सर्वानंद जी का समाधि स्थल बना हुआ है ! जहाँ हजारों प्रेमी नित्य-नियम से दर्शन, सुमरन का लाभ लेते हैं ! सतगुरु स्वामी टेऊँराम जी महाराज का साप्ताहिक जन्मदिन-शनिवार, **मासिक जन्म चौथ** एवं आषाढ़ मास में **सदगुरु टेऊँराम जन्म जयंती** पूरे विश्व भर में बड़े श्रद्धा भक्ति भाव से मनाया जाती है ! स्वामी जी का मुख्य प्रसाद ढोढ़ा-चटनी हैं ! जो कि सभी प्रेम प्रकाश आश्रमों में वितरण किया जाता हैं !
+
+सतगुरु महाराज जी की वाणी को **"श्री प्रेम प्रकाश ग्रन्थ"** में संजोया गया है ! जो सभी वेद शास्त्रों का सार तत्व है ! सतगुरु महाराज जी द्वारा रचित अनुभव की वाणी सोलह शिक्षाएँ भी है ! जिसमें पूरे वेद शास्त्रों का ज्ञान समाया हुआ है ! इसी प्रकार  सतगुरु स्वामी टेऊँराम जी महाराज द्वारा **ब्रह्मदर्शनी** की रचना भी की गई ! जिसमें पूरा ब्रह्मज्ञान समाया हुआ है ! जिसका नित्य नियम से पाठ करना चाहिए ! सतगुरु महाराज जी के **शांति के दोहे** जिसका पाठ करने से शांति मिलती है !
+
+वर्तमान में सतगुरु स्वामी टेऊँराम जी महाराज के देश-विदेश में लगभग 150 प्रेम प्रकाश आश्रम बने हुए हैं ! जहां नित्य नियम भजन सत्संग, आरती , प्रार्थना होती है ! श्री अमरापुर स्थान जयपुर में "गौशाला" बनी हुई हैं ! जहाँ नित्यप्रति गौ माता की सोवा होती है ! इसी प्रकार जयपुर के मानसरोवर में विशाल **"सदगुरु टेऊँराम गौशाला"** बनी हुई है ! जिसमे लगभग २५० गौमाता की सेवा होती है !
+
+स्वामी जी के नाम से रामेश्वर धाम एवं उज्जैन में स्वामी टेऊँराम घाट भी बने हुए ! सत्गुरु स्वामी टेऊँराम जी महाराज के नाम से अनेक स्थानों पर सद्गुरु टेऊँराम चौक, मार्ग, सर्किल, पथ, गौशाला, विद्यालय, बाग बगीचें एवं सेवा समितियां आदि बनी हुई है !
+
+महायोगी युगपुरुष आचार्य सतगुरु स्वामी टेऊँराम जी महाराज 55 वर्ष की आयु तक धराधाम पर रहें ! फिर अपनी लीला समेट कर सिंधी चार तारीख, शनिवार, पुरुषोत्तम मास, सम्वत् 1999 को पंच भौतिक शरीर का त्याग कर पारब्रह्म की ज्योति में समा हो गये ! महापुरुषों के श्री चरणों में कोटि कोटि वंदन...... सतनाम साक्षी!!!
+
+**!! सद्‌गुरु स्वामी टेऊँराम जी महाराज द्वारा रचित ग्रन्थावली !!**
+
+श्री प्रेम प्रकाश ग्रन्थ (795 पृष्ठीय आध्यात्मिक महाग्रंथ),
+श्री प्रेम प्रकाश दोहावली (1375 दोहे),
+श्री ब्रह्मदर्शनी (250 ब्रह्म पद),
+श्री कवितावली-छन्दावली (पद-छन्द),
+श्री अमरापुर वाणी (हिन्दी-सिन्धी भजन संग्रह),
+सलोक माला (108 सलोक), सोलह शिक्षाएँ, शान्ति के दोहे, अमर कथा आदि अनुभवी वाणी का अमूल्य खजाना 'महाराज श्री' द्वारा रचित है ! जो कि श्री अमरापुर स्थान जयपुर सहित सभी प्रेम प्रकाश आश्रमों में उपलब्ध हैं !
+ऐसे युगपुरुष - युगदृष्टा कर्मयोगी को हमारा शत्- शत् नमन् !12:T2b09,**युगपुरुष आचार्य श्री 1008 सद्‌गुरु स्वामी टेऊँराम जी महाराज**
+
+आचार्य श्री सद्‌गुरु स्वामी टेऊँराम जी महाराज का जन्म सिन्ध प्रदेश, हैदराबाद जिले के खण्डू गाँव विक्रम सम्वत् 1944, सिन्धी चार तारीख, आषाढ़ शुक्ल पक्ष, षष्ठी तिथि, शनिवार का दिन, प्रातः 5 बजे फूलवंशी, क्षत्रिय कुल में हुआ था ! जैसे प्रभु श्री राम का जन्म सरियु नदी, भगवान श्री कृष्ण यमुना नदी के तट पर हुआ वैसे ही स्वामी जी का जन्म भी "सिन्धु नदी" के पावन तट पर हुआ था !
+
+स्वामी जी की **"माता श्री"** का नाम **कृष्णा देवी** और **"पिता श्री"** का नाम **श्री चेलाराम जी** था! माता कृष्णा देवी स्वामी जी को गोद में लेकर प्रतिदिन मीठे स्वर से **"शिवोऽहम्"** व **"राम नाम"** की लोरी सुनाती थी ! पण्डित जयराम जी ने स्वामी जी के ग्रह नक्षत्र देखकर भविष्यवाणी की कि **यह बालक होनहार होगा तथा अवतार के रूप में कहलायेगा** और फिर स्वामी का नाम **"टेऊँराम"** रखा !
+
+पिता चेलाराम जी ने ४-६ वर्ष की आयु में स्वामी जी को पाठशाला पढ़ने के लिए भेजा ! किन्तु पढ़ाई में मन नही लगा! तब स्वामी जी ने केवल एक **"ॐ"** अक्षर ही कंठरस्त किया ! स्वामी जी १३-१४ वर्ष के हुए ! तब दादा साईं आसूराम जी महाराज से नाम-दीक्षा प्राप्त कर भगवत भजन में लग गए !
+
+अवतारी महापुरुष सतगुरु स्वामी टेऊँराम जी महाराज ने अपना पंथ, ग्रन्थ, मंत्र एवं थाम अपने प्रचण्ड तप भक्ति ज्ञान के बल से बनाया!
+**पंथ** : श्री प्रेम प्रकाश पंथ
+**मंत्र** : सतनाम साक्षी
+**ग्रन्थ** : श्री प्रेम प्रकाश ग्रन्थ
+**धाम** : श्री अमरापुर धाम
+
+सतगुरु स्वामी टेऊँराम जी महाराज  ने सर्वप्रथम सिंध प्रदेश में रेत के रीले पर टण्डे आदम "अमरापुर दरबार" का निर्माण किया ! जिससे स्वामी जी को **डिब वाले सांई के नाम** से भी जाना जाता था !
+
+सतगुरु स्वामी टेऊँराम जी महाराज को सर्वप्रथम **"भगवान श्री लक्ष्मीनारायण"** के दर्शन हुए ! इसीलिए सभी प्रेम प्रकाश आश्रमों में इष्टदेव **"भगवान श्री लक्ष्मीनारायण"** की प्रतिमा विराजमान की गई है! सतगुरु स्वामी टेऊँराम जी महाराज के  द्वितीय पीठाधिश्वर स्वामी सर्वानन्द जी महाराज ने देश-विभाजन के पश्चात जयपुर में **"श्री अमरापुर दरबार"** का निर्माण करवाया ! जो आज श्री प्रेम प्रकाश आश्रम (मण्डल) का मुख्यालय है !
+
+श्री अमरापुर स्थान जयपुर में टण्डेआदम व खंडू गांव की रज ( मिट्टी) दर्शनार्थ रखी गयी हैं ! मंदिर के गर्भगृह में सतगुरु स्वामी टेऊँराम जी महाराज, स्वामी  सर्वानंद जी का समाधि स्थल बना हुआ है ! जहाँ हजारों प्रेमी नित्य-नियम से दर्शन, सुमरन का लाभ लेते हैं ! सतगुरु स्वामी टेऊँराम जी महाराज का साप्ताहिक जन्मदिन-शनिवार, **मासिक जन्म चौथ** एवं आषाढ़ मास में **सदगुरु टेऊँराम जन्म जयंती** पूरे विश्व भर में बड़े श्रद्धा भक्ति भाव से मनाया जाती है ! स्वामी जी का मुख्य प्रसाद ढोढ़ा-चटनी हैं ! जो कि सभी प्रेम प्रकाश आश्रमों में वितरण किया जाता हैं !
+
+सतगुरु महाराज जी की वाणी को **"श्री प्रेम प्रकाश ग्रन्थ"** में संजोया गया है ! जो सभी वेद शास्त्रों का सार तत्व है ! सतगुरु महाराज जी द्वारा रचित अनुभव की वाणी सोलह शिक्षाएँ भी है ! जिसमें पूरे वेद शास्त्रों का ज्ञान समाया हुआ है ! इसी प्रकार  सतगुरु स्वामी टेऊँराम जी महाराज द्वारा **ब्रह्मदर्शनी** की रचना भी की गई ! जिसमें पूरा ब्रह्मज्ञान समाया हुआ है ! जिसका नित्य नियम से पाठ करना चाहिए ! सतगुरु महाराज जी के **शांति के दोहे** जिसका पाठ करने से शांति मिलती है !
+
+वर्तमान में सतगुरु स्वामी टेऊँराम जी महाराज के देश-विदेश में लगभग 150 प्रेम प्रकाश आश्रम बने हुए हैं ! जहां नित्य नियम भजन सत्संग, आरती , प्रार्थना होती है ! श्री अमरापुर स्थान जयपुर में "गौशाला" बनी हुई हैं ! जहाँ नित्यप्रति गौ माता की सोवा होती है ! इसी प्रकार जयपुर के मानसरोवर में विशाल **"सदगुरु टेऊँराम गौशाला"** बनी हुई है ! जिसमे लगभग २५० गौमाता की सेवा होती है !
+
+स्वामी जी के नाम से रामेश्वर धाम एवं उज्जैन में स्वामी टेऊँराम घाट भी बने हुए ! सत्गुरु स्वामी टेऊँराम जी महाराज के नाम से अनेक स्थानों पर सद्गुरु टेऊँराम चौक, मार्ग, सर्किल, पथ, गौशाला, विद्यालय, बाग बगीचें एवं सेवा समितियां आदि बनी हुई है !
+
+महायोगी युगपुरुष आचार्य सतगुरु स्वामी टेऊँराम जी महाराज 55 वर्ष की आयु तक धराधाम पर रहें ! फिर अपनी लीला समेट कर सिंधी चार तारीख, शनिवार, पुरुषोत्तम मास, सम्वत् 1999 को पंच भौतिक शरीर का त्याग कर पारब्रह्म की ज्योति में समा हो गये ! महापुरुषों के श्री चरणों में कोटि कोटि वंदन...... सतनाम साक्षी!!!
+
+**!! सद्‌गुरु स्वामी टेऊँराम जी महाराज द्वारा रचित ग्रन्थावली !!**
+
+श्री प्रेम प्रकाश ग्रन्थ (795 पृष्ठीय आध्यात्मिक महाग्रंथ),
+श्री प्रेम प्रकाश दोहावली (1375 दोहे),
+श्री ब्रह्मदर्शनी (250 ब्रह्म पद),
+श्री कवितावली-छन्दावली (पद-छन्द),
+श्री अमरापुर वाणी (हिन्दी-सिन्धी भजन संग्रह),
+सलोक माला (108 सलोक), सोलह शिक्षाएँ, शान्ति के दोहे, अमर कथा आदि अनुभवी वाणी का अमूल्य खजाना 'महाराज श्री' द्वारा रचित है ! जो कि श्री अमरापुर स्थान जयपुर सहित सभी प्रेम प्रकाश आश्रमों में उपलब्ध हैं !
+ऐसे युगपुरुष - युगदृष्टा कर्मयोगी को हमारा शत्- शत् नमन् !8:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"सद्‌गुरु टेऊँराम जयंती 30 जून 2025 पर विशेष लेख\",\"url\":\"https://amrapurdarbar.in/article/swami-teoonram-parichay\",\"image\":\"https://amrapurdarbar.in/images/articles/swami-teoonram-parichay.jpeg\",\"author\":{\"@type\":\"Person\",\"name\":\"Prem Prakashi Sant Shri Mohanlal (Sant Monuram Ji)\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Amrapur Darbar\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://amrapurdarbar.in/images/logo.png\"}},\"datePublished\":\"2025-06-25\",\"dateModified\":\"2025-06-25\"}"}}],["$","$L10",null,{"enArticle":{"date":"25","year":"2025","month":"June","title":"सद्‌गुरु टेऊँराम जयंती 30 जून 2025 पर विशेष लेख","author":"monu_ram_sai_ji","image_url":"/images/articles/swami-teoonram-parichay.jpeg","article":"$11"},"hiArticle":{"date":"25","year":"2025","month":"June","title":"सद्‌गुरु टेऊँराम जयंती 30 जून 2025 पर विशेष लेख","author":"monu_ram_sai_ji","image_url":"/images/articles/swami-teoonram-parichay.jpeg","article":"$12"},"enAuthor":{"name":"Prem Prakashi Sant Shri Mohanlal (Sant Monuram Ji)","place":"Shri Amrapur Asthan, Jaipur","image_url":"/images/authors/monu-ram-sai-ji-icon.jpeg"},"hiAuthor":{"name":"प्रेम प्रकाशी संत श्री मोहनलाल (संत मोनूराम जी)","place":"श्री अमरापुर स्थान, जयपुर","image_url":"/images/authors/monu-ram-sai-ji-icon.jpeg"}}]]
+e:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"सद्‌गुरु टेऊँराम जयंती 30 जून 2025 पर विशेष लेख | Amrapur Darbar"}],["$","meta","2",{"name":"description","content":"युगपुरुष आचार्य श्री 1008 सद्‌गुरु स्वामी टेऊँराम जी महाराज  आचार्य श्री सद्‌गुरु स्वामी टेऊँराम जी महाराज का जन्म सिन्ध प्रदेश, हैदराबाद जिले के खण्डू गाँव विक"}],["$","link","3",{"rel":"canonical","href":"https://amrapurdarbar.in/article/swami-teoonram-parichay/"}],["$","meta","4",{"property":"og:title","content":"सद्‌गुरु टेऊँराम जयंती 30 जून 2025 पर विशेष लेख"}],["$","meta","5",{"property":"og:description","content":"युगपुरुष आचार्य श्री 1008 सद्‌गुरु स्वामी टेऊँराम जी महाराज  आचार्य श्री सद्‌गुरु स्वामी टेऊँराम जी महाराज का जन्म सिन्ध प्रदेश, हैदराबाद जिले के खण्डू गाँव विक"}],["$","meta","6",{"property":"og:image","content":"https://amrapurdarbar.in/images/articles/swami-teoonram-parichay.jpeg"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Amrapur Darbar | Prem Prakash Ashram"}],["$","meta","10",{"name":"twitter:description","content":"Official Website of Prem Prakash Ashram"}],["$","meta","11",{"name":"twitter:image","content":"https://amrapurdarbar.in/images/articles/swami-teoonram-maharaj.jpeg"}],["$","link","12",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"48x48"}],["$","link","13",{"rel":"icon","href":"/icon.png?1ae7471ccc17878d","type":"image/png","sizes":"96x96"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?46f714231510fd30","type":"image/png","sizes":"180x180"}]]
+a:null

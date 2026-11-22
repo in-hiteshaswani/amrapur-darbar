@@ -1,0 +1,138 @@
+1:"$Sreact.fragment"
+2:I[3704,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],""]
+3:I[6535,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"ViewportProvider"]
+4:I[2686,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+5:I[5244,[],""]
+6:I[3866,[],""]
+7:I[6831,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+9:I[6213,[],"OutletBoundary"]
+b:I[6213,[],"MetadataBoundary"]
+d:I[6213,[],"ViewportBoundary"]
+f:I[4835,[],""]
+:HL["/_next/static/media/388cf58c68f01c86-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/9781a6899c2d9862-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/a40b499ae980b7dc-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/css/59bbd0bf5e6d48ea.css","style"]
+:HL["/_next/static/css/9c1a9befb9896ce4.css","style"]
+0:{"P":null,"b":"gUatX8Rd0htQ_hnd2wPRS","p":"","c":["","article","bhagwan-jhulelal-sai-ja-jeevan-parichay",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","bhagwan-jhulelal-sai-ja-jeevan-parichay","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/59bbd0bf5e6d48ea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"name":"google","content":"notranslate"}],["$","meta",null,{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta",null,{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta",null,{"name":"apple-mobile-web-app-title","content":"Amrapur"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","$L2",null,{"strategy":"afterInteractive","src":"https://www.googletagmanager.com/gtag/js?id=G-94R8E50DE5"}],["$","$L2",null,{"id":"google-analytics","strategy":"afterInteractive","children":"\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-94R8E50DE5');\n        "}]]}],["$","body",null,{"className":"__className_1daeb3","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","div",null,{"className":"pageContent","children":["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L7",null,{}]]}]}]]}]]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","bhagwan-jhulelal-sai-ja-jeevan-parichay","d"],["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9c1a9befb9896ce4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":"$La"}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","BvceEEX8voFjcpX8yd-VU",{"children":[["$","$Lb",null,{"children":"$Lc"}],["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]]}],false]],"m":"$undefined","G":["$f","$undefined"],"s":false,"S":true}
+10:I[3103,["698","static/chunks/698-bc51e0f76bb5e031.js","550","static/chunks/550-a5c7d2a6785d900c.js","225","static/chunks/app/article/%5Bslug%5D/page-b86a02cfdca7cfc4.js"],"default"]
+11:T1243,🙏 **भगवान श्री झूलेलाल साईं जी का संक्षिप्त जीवन परिचय** 🙏
+
+🌹 नाम :- भगवान श्री झूलेलाल (उडेरोलाल/ अमरलाल)
+
+🌹 जन्म :- सम्वत् 1007 चैत्र शुक्ल द्वितीया
+
+🌹 ईस्वी सन् - 950
+
+🌹 दिन :- शुक्रवार (थारूं) - जुम्मो
+
+🌹 तिथि :- चन्द्र दर्शन (चण्ड) चेटीचण्ड
+
+🌹 अवतरण पर नाम :- उडेरोलाल
+
+🌹 नामकरण संस्कार छठी पर नाम :-  उदय चन्द
+
+🌹 पिता श्री का नाम :- भक्त रतन राय
+
+🌹 माता श्री का नाम :- माता देवकी
+
+🌹 जन्म स्थान :- नसरपुर
+
+🌹 जन्म का समय :-  सांयकाल संध्या
+
+🌹 गुरु दीक्षा / श्री गुरुदेव :- श्री गुरु गोरखनाथ जी महाराज
+
+🌹 विद्या अध्ययन :- 5 से 8 वर्ष की आयु तक...
+
+🌹 वेदों का अध्ययन :- 8 से 10 तक..
+
+🌹 उपनयन संस्कार (जनेऊ) :- 8 वर्ष में हुआ....
+
+🌹 अवतार लेने का उद्देश्य :- सनातन हिंदू धर्म की रक्षा करना...
+
+🌹 भगवान श्री झूलेलाल जी के अनेक नाम :-  उडेरोलाल , उदय चन्द , ज़िंदह पीर , अमर लाल...
+
+🌹 धराधाम पर कितने वर्ष लीला की :- मात्र 13 वर्ष 6 महिने तक अनेक लीलाऐं कीं....
+
+🌹 अंतर्ध्यान दिवस :- सम्वत् 1020 , भाद्रपद शुक्ल चतुर्दशी अर्थात अनन्त चतुर्दशी , सांय संध्या काल , ईस्वी सन्-963)
+
+🌹 समाधि स्थल उडेरो लाल आस्थान:- उडेरो लाल रेल्वे स्टेशन के पास एक ही स्थान पर एक ओर अखंड ज्योति मन्दिर दूसरी ओर तुरबत
+
+🌹 भगवान श्री झूलेलाल जी के प्रमुख उत्सव एवं दिवस :-  1-प्रति शुक्रवार- साप्ताहिक अवतरण दिवस, 2-प्रतिमाह चंद्र दर्शन- मासिक अवतरण दिवस, 3-वार्षिक चेटीचण्ड- महापर्व जयंती महोत्सव, 4-असूचण्ड- एकता दिवस पर्व,  5- अनंत चतुर्दशी- अंतर्ध्यान दिवस तथा 6-मनोकामना पूर्ण व्रत- चालीहा साहब....
+
+🌹 भगवान श्री झूलेलाल जी के मूल मंत्र :-  ॐ श्री वरूणाय नमः , ॐ श्री उदय चन्द्राय नमः , ॐ श्री ज्योति स्वरूपाय नमः , ॐ श्री अमरलालय नमः....
+
+🌹 साप्ताहिक जन्म दिवस :- शुक्रवार (थारूं)
+
+🌹 मासिक जन्म दिवस :- चन्द्र दर्शन (चण्ड)
+
+🌹 पंथ स्थापना:-  दरिया पंथ (जल की सेवा करना तथा ज्योति का ध्यान करना)
+
+🌹 मुख्य पूजा-पाठ:- जल की पूजा, ज्योति का ध्यान व बहराणा साहब... 
+
+🌹 पलउ :- पलउ जे पाईनि- तिनि जा खांविन्द खाली न करीं....
+
+🌹 पंजिड़ा :- उतर ॾांहुं उथी आयो , मुंहिंजो सुहिणो सांवलु शाहु....
+
+🌹 आरती :- 1. गावे गावे परम पद पावे, अमर ज़िंदा तेरी आरती.... 2. ओम जय दूलह देवा....12:T1243,🙏 **भगवान श्री झूलेलाल साईं जी का संक्षिप्त जीवन परिचय** 🙏
+
+🌹 नाम :- भगवान श्री झूलेलाल (उडेरोलाल/ अमरलाल)
+
+🌹 जन्म :- सम्वत् 1007 चैत्र शुक्ल द्वितीया
+
+🌹 ईस्वी सन् - 950
+
+🌹 दिन :- शुक्रवार (थारूं) - जुम्मो
+
+🌹 तिथि :- चन्द्र दर्शन (चण्ड) चेटीचण्ड
+
+🌹 अवतरण पर नाम :- उडेरोलाल
+
+🌹 नामकरण संस्कार छठी पर नाम :-  उदय चन्द
+
+🌹 पिता श्री का नाम :- भक्त रतन राय
+
+🌹 माता श्री का नाम :- माता देवकी
+
+🌹 जन्म स्थान :- नसरपुर
+
+🌹 जन्म का समय :-  सांयकाल संध्या
+
+🌹 गुरु दीक्षा / श्री गुरुदेव :- श्री गुरु गोरखनाथ जी महाराज
+
+🌹 विद्या अध्ययन :- 5 से 8 वर्ष की आयु तक...
+
+🌹 वेदों का अध्ययन :- 8 से 10 तक..
+
+🌹 उपनयन संस्कार (जनेऊ) :- 8 वर्ष में हुआ....
+
+🌹 अवतार लेने का उद्देश्य :- सनातन हिंदू धर्म की रक्षा करना...
+
+🌹 भगवान श्री झूलेलाल जी के अनेक नाम :-  उडेरोलाल , उदय चन्द , ज़िंदह पीर , अमर लाल...
+
+🌹 धराधाम पर कितने वर्ष लीला की :- मात्र 13 वर्ष 6 महिने तक अनेक लीलाऐं कीं....
+
+🌹 अंतर्ध्यान दिवस :- सम्वत् 1020 , भाद्रपद शुक्ल चतुर्दशी अर्थात अनन्त चतुर्दशी , सांय संध्या काल , ईस्वी सन्-963)
+
+🌹 समाधि स्थल उडेरो लाल आस्थान:- उडेरो लाल रेल्वे स्टेशन के पास एक ही स्थान पर एक ओर अखंड ज्योति मन्दिर दूसरी ओर तुरबत
+
+🌹 भगवान श्री झूलेलाल जी के प्रमुख उत्सव एवं दिवस :-  1-प्रति शुक्रवार- साप्ताहिक अवतरण दिवस, 2-प्रतिमाह चंद्र दर्शन- मासिक अवतरण दिवस, 3-वार्षिक चेटीचण्ड- महापर्व जयंती महोत्सव, 4-असूचण्ड- एकता दिवस पर्व,  5- अनंत चतुर्दशी- अंतर्ध्यान दिवस तथा 6-मनोकामना पूर्ण व्रत- चालीहा साहब....
+
+🌹 भगवान श्री झूलेलाल जी के मूल मंत्र :-  ॐ श्री वरूणाय नमः , ॐ श्री उदय चन्द्राय नमः , ॐ श्री ज्योति स्वरूपाय नमः , ॐ श्री अमरलालय नमः....
+
+🌹 साप्ताहिक जन्म दिवस :- शुक्रवार (थारूं)
+
+🌹 मासिक जन्म दिवस :- चन्द्र दर्शन (चण्ड)
+
+🌹 पंथ स्थापना:-  दरिया पंथ (जल की सेवा करना तथा ज्योति का ध्यान करना)
+
+🌹 मुख्य पूजा-पाठ:- जल की पूजा, ज्योति का ध्यान व बहराणा साहब... 
+
+🌹 पलउ :- पलउ जे पाईनि- तिनि जा खांविन्द खाली न करीं....
+
+🌹 पंजिड़ा :- उतर ॾांहुं उथी आयो , मुंहिंजो सुहिणो सांवलु शाहु....
+
+🌹 आरती :- 1. गावे गावे परम पद पावे, अमर ज़िंदा तेरी आरती.... 2. ओम जय दूलह देवा....8:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"\\\"चेटीचण्ड\\\" 20 मार्च 2026 पर विशेष\",\"url\":\"https://amrapurdarbar.in/article/bhagwan-jhulelal-sai-ja-jeevan-parichay\",\"image\":\"https://amrapurdarbar.in/images/articles/jhulelal-sai-image.jpg\",\"author\":{\"@type\":\"Person\",\"name\":\"Prem Prakashi Sant Shri Mohanlal (Sant Monuram Ji)\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Amrapur Darbar\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://amrapurdarbar.in/images/logo.png\"}},\"datePublished\":\"2026-03-20\",\"dateModified\":\"2026-03-20\"}"}}],["$","$L10",null,{"enArticle":{"date":"20","year":"2026","month":"March","title":"\"चेटीचण्ड\" 20 मार्च 2026 पर विशेष","author":"monu_ram_sai_ji","image_url":"/images/articles/jhulelal-sai-image.jpg","article":"$11"},"hiArticle":{"date":"20","year":"2026","month":"March","title":"\"चेटीचण्ड\" 20 मार्च 2026 पर विशेष","author":"monu_ram_sai_ji","image_url":"/images/articles/jhulelal-sai-image.jpg","article":"$12"},"enAuthor":{"name":"Prem Prakashi Sant Shri Mohanlal (Sant Monuram Ji)","place":"Shri Amrapur Asthan, Jaipur","image_url":"/images/authors/monu-ram-sai-ji-icon.jpeg"},"hiAuthor":{"name":"प्रेम प्रकाशी संत श्री मोहनलाल (संत मोनूराम जी)","place":"श्री अमरापुर स्थान, जयपुर","image_url":"/images/authors/monu-ram-sai-ji-icon.jpeg"}}]]
+e:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"\"चेटीचण्ड\" 20 मार्च 2026 पर विशेष | Amrapur Darbar"}],["$","meta","2",{"name":"description","content":"🙏 भगवान श्री झूलेलाल साईं जी का संक्षिप्त जीवन परिचय 🙏  🌹 नाम :- भगवान श्री झूलेलाल (उडेरोलाल/ अमरलाल)  🌹 जन्म :- सम्वत् 1007 चैत्र शुक्ल द्वितीया  🌹 ईस्वी"}],["$","link","3",{"rel":"canonical","href":"https://amrapurdarbar.in/article/bhagwan-jhulelal-sai-ja-jeevan-parichay/"}],["$","meta","4",{"property":"og:title","content":"\"चेटीचण्ड\" 20 मार्च 2026 पर विशेष"}],["$","meta","5",{"property":"og:description","content":"🙏 भगवान श्री झूलेलाल साईं जी का संक्षिप्त जीवन परिचय 🙏  🌹 नाम :- भगवान श्री झूलेलाल (उडेरोलाल/ अमरलाल)  🌹 जन्म :- सम्वत् 1007 चैत्र शुक्ल द्वितीया  🌹 ईस्वी"}],["$","meta","6",{"property":"og:image","content":"https://amrapurdarbar.in/images/articles/jhulelal-sai-image.jpg"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Amrapur Darbar | Prem Prakash Ashram"}],["$","meta","10",{"name":"twitter:description","content":"Official Website of Prem Prakash Ashram"}],["$","meta","11",{"name":"twitter:image","content":"https://amrapurdarbar.in/images/articles/swami-teoonram-maharaj.jpeg"}],["$","link","12",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"48x48"}],["$","link","13",{"rel":"icon","href":"/icon.png?1ae7471ccc17878d","type":"image/png","sizes":"96x96"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?46f714231510fd30","type":"image/png","sizes":"180x180"}]]
+a:null

@@ -1,0 +1,94 @@
+1:"$Sreact.fragment"
+2:I[3704,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],""]
+3:I[6535,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"ViewportProvider"]
+4:I[2686,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+5:I[5244,[],""]
+6:I[3866,[],""]
+7:I[6831,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+9:I[6213,[],"OutletBoundary"]
+b:I[6213,[],"MetadataBoundary"]
+d:I[6213,[],"ViewportBoundary"]
+f:I[4835,[],""]
+:HL["/_next/static/media/388cf58c68f01c86-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/9781a6899c2d9862-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/a40b499ae980b7dc-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/css/59bbd0bf5e6d48ea.css","style"]
+:HL["/_next/static/css/9c1a9befb9896ce4.css","style"]
+0:{"P":null,"b":"gUatX8Rd0htQ_hnd2wPRS","p":"","c":["","article","swami-haridasram-ji-jeevan-parichay",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","swami-haridasram-ji-jeevan-parichay","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/59bbd0bf5e6d48ea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"name":"google","content":"notranslate"}],["$","meta",null,{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta",null,{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta",null,{"name":"apple-mobile-web-app-title","content":"Amrapur"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","$L2",null,{"strategy":"afterInteractive","src":"https://www.googletagmanager.com/gtag/js?id=G-94R8E50DE5"}],["$","$L2",null,{"id":"google-analytics","strategy":"afterInteractive","children":"\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-94R8E50DE5');\n        "}]]}],["$","body",null,{"className":"__className_1daeb3","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","div",null,{"className":"pageContent","children":["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L7",null,{}]]}]}]]}]]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","swami-haridasram-ji-jeevan-parichay","d"],["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9c1a9befb9896ce4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":"$La"}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","hLE9HGBOokaTvwi6STzgA",{"children":[["$","$Lb",null,{"children":"$Lc"}],["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]]}],false]],"m":"$undefined","G":["$f","$undefined"],"s":false,"S":true}
+10:I[3103,["698","static/chunks/698-bc51e0f76bb5e031.js","550","static/chunks/550-a5c7d2a6785d900c.js","225","static/chunks/app/article/%5Bslug%5D/page-b86a02cfdca7cfc4.js"],"default"]
+11:T25fd,सद्गुरु स्वामी हरिदासराम जी महाराज का जन्म - सिन्धी तारीख - 13 वैशाख - पूर्णिमा - 30 मार्च 1930 (रविवार) के दिन - सिन्ध के 'घुन्डन' गाँव में हुआ था ! उनके पिताश्री का नाम 'श्री हीरानंद जी' और माता श्री का नाम 'मोतिलबाई' था !
+
+स्वामी जी ने नाम दान की दीक्षा **'सतगुरु स्वामी सर्वानन्द जी महाराज'** से प्राप्त की थी !
+
+स्वामी जी श्री प्रेम प्रकाश मण्डल के 'चतुर्थ पीठाधीश्वर' थे! 'महाराज श्री' ने 1992 से 2000 तक (8 वर्ष) मण्डल के सेवा कार्यों को निष्ठा पूर्वक संभाला और श्री गुरुदेव की यश कीर्ति को चहुँ ओर फैलाया !
+
+स्वामी जी ने अनेक ग्रंथों की रचना की ! जिसमे मुख्य - श्री अमरापुर दर्शन, नित्य नियम प्रार्थना एवं सतगुरु स्वामी सर्वानन्द जी महाराज का जीवन चरितामृत ! इसी प्रकार स्वामी जी ने अनेक ग्रन्थ व भजनों की भी रचना की !
+
+स्वामी जी की 'गुरु के प्रति' अगाध निष्ठा थी ! वे 'महर्षि सतगुरु सर्वानन्द जी महाराज' की खूब तन-मन से सेवा किया करते थे ! श्री अमरापुर दरबार में सतगुरु सर्वानन्द जी के कमरे के पास ही एक छोटा सा कमरा बना हुआ था! वहीं निवास किया करते थे ! जहाँ आज उनका **'चित्र प्रर्दशनी स्थल'** बना हुआ है !
+
+स्वामी जी प्रातः 4 बजे से पहले उठ जाया करते थे ! फिर 'सद्गुरु सर्वानन्द जी महाराज' की सेवा में दातुन, तोलिया, गर्म पानी आदि आवश्यक वस्तुएं पहले से ही तैयार करके रख देते थे ! सेवा कैसे करनी चाहिए ? ये इन महापुरुषों से सीखना चाहिए ! स्वामी जी सेवा में सदैव तत्पर रहते थे !
+
+स्वामी जी आदर्श व मर्यादा की साक्षात मूर्ति थे ! समय की पाबंदी का विशेष ध्यान रखते थे! उनका जीवन सरल व सादा था! वे सादे वस्त्र धारण करते व भोजन भी सादा ही खाते थे !
+
+स्वामी जी सदैव **'आचार्य उपासना'** को विशेष महत्व देते थे ! कहते थे- जैसे एक पेड़ की **'जड'** (मूल) को पानी देने से सारी टहनियाँ हरी-भरी हो जाती है! वैसे ही 'आचार्य श्री' की भक्ति करने से सबकी पूजा हो जातीं हैं! ये ही सबसे बड़ी गुरु भक्ति हैं। अतः "**आचार्य श्री सद्गुरु टेऊँराम जी महाराज**" की ही भक्ति-उपासना सभी को करनी चाहिए !
+
+स्वामी जी आचार्य श्री का महामन्त्र **सतनाम साक्षी** जपने पर विशेष जोर देते थे! गुरु मंत्र ही सर्वश्रेष्ठ है ! भक्तों को **'गुरु मंत्र'** देते समय आचार्य श्री की प्रतिमा देते थे और कहते थे तुम्हें इन्हीं का ही ध्यान- चिंतन करना है !
+
+ स्वामी जी की श्री गुरु दरबार के प्रति उनकी अनन्य निष्ठा थी ! गुरु दरबार की सेवा स्वयं करते थे और सभी से करवाते भी थे! पदासीन होने पर भी अपने आप को हमेशा **'गुरु दर'** का सेवादारी मानते थे !
+
+स्वामी जी सत्संग प्रारम्भ करने से पहले ये प्रार्थना- सद्गुरु सर्वानन्द हमें- अभय दान दीजिए...और फिर... जय जय-जय टेऊँराम स्वामी - कृपा करो प्रभु अंतर्यामी...से पूर्ण किया करते थे।
+
+स्वामी जी को रामायण, गीता, भागवत, उपनिषद, वेद आदि अनेक शास्त्रों का भरपूर ज्ञान था ! सभी को शास्त्र पढ़ने के लिये प्रेरित करते थे !
+
+स्वामी जी मे सादगी, समय की पाबन्दी, मर्यादा, निडरता, निर्भीकता, सेवाभाव, गुरुभक्ति, संतो से स्नेहभाव, गुरु समर्पण और 'आचार्य श्री' के प्रति निष्ठा आदि अनेक गुण विद्यमान थे !
+
+स्वामी जी अक्सर सिंधी बोली को बचाने के लिये कहते थे ! सिंधी बोली हमारी **'मातृ भाषा'** है! घर मे सभी से सिंधी में बात करो ! अपने धर्म व सिंधी बोली से प्यार करो ! उसकी रक्षा करो ! तभी हमारा सनातन धर्म व सिंधी बोली बचेगी !
+
+स्वामी जी सन- 1996 में कुछ संतो को साथ लेकर सिन्ध यात्रा करने गए थे ! वहां से **'सद्गुरु टेऊँराम बाबा जी'** की 'पावन जन्म स्थली- खंडू गांव' एवं 'श्री अमरापुर दरबार- टण्डा आदम' की 'पवित्र रज' साथ लाये थे ! उस **'पवित्र रज'** को वर्तमान श्री अमरापुर स्थान जयपुर में दर्शनों के लिए रखा गया है !
+
+स्वामी जी सनातन हिन्दू धर्म की रक्षा के हेतु **'जनेऊँ व चोटी'** धारण करने के लिये कहते थे ! इसी के साथ कहते थे कि हमारे सिंधी समुदाय के इष्टदेव **'भगवान श्री झूलेलाल जी'** है ! हमें उनकी पूजा अर्चना छोड़नी नही चाहिए ! चाहे हम किसी भी पंथ या सम्प्रदाय को क्यों न मानते हो !
+
+स्वामी जी **'पावन चैत्र मेले'** के शुभ अवसर पर सदैव कहते थे- मेले के मालिक - **आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज** है ! हम तो उनके दास व सेवक है !
+
+स्वामी जी 26 अगस्त 2000 शनिवार- एकादशी के दिन इस पंचभौतिक देह का त्याग कर ब्रह्म की ज्योत में लीन हो गए ! **'महाराज श्री'** के पार्थिव शरीर को तीर्थ नगरी हरिद्वार में **'जल समाधि'** प्रदान की गई !
+
+ऐसे मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज के पावन 'श्री चरणों' मे शत-शत नमन... कोटि-कोटि वन्दन...12:T25fd,सद्गुरु स्वामी हरिदासराम जी महाराज का जन्म - सिन्धी तारीख - 13 वैशाख - पूर्णिमा - 30 मार्च 1930 (रविवार) के दिन - सिन्ध के 'घुन्डन' गाँव में हुआ था ! उनके पिताश्री का नाम 'श्री हीरानंद जी' और माता श्री का नाम 'मोतिलबाई' था !
+
+स्वामी जी ने नाम दान की दीक्षा **'सतगुरु स्वामी सर्वानन्द जी महाराज'** से प्राप्त की थी !
+
+स्वामी जी श्री प्रेम प्रकाश मण्डल के 'चतुर्थ पीठाधीश्वर' थे! 'महाराज श्री' ने 1992 से 2000 तक (8 वर्ष) मण्डल के सेवा कार्यों को निष्ठा पूर्वक संभाला और श्री गुरुदेव की यश कीर्ति को चहुँ ओर फैलाया !
+
+स्वामी जी ने अनेक ग्रंथों की रचना की ! जिसमे मुख्य - श्री अमरापुर दर्शन, नित्य नियम प्रार्थना एवं सतगुरु स्वामी सर्वानन्द जी महाराज का जीवन चरितामृत ! इसी प्रकार स्वामी जी ने अनेक ग्रन्थ व भजनों की भी रचना की !
+
+स्वामी जी की 'गुरु के प्रति' अगाध निष्ठा थी ! वे 'महर्षि सतगुरु सर्वानन्द जी महाराज' की खूब तन-मन से सेवा किया करते थे ! श्री अमरापुर दरबार में सतगुरु सर्वानन्द जी के कमरे के पास ही एक छोटा सा कमरा बना हुआ था! वहीं निवास किया करते थे ! जहाँ आज उनका **'चित्र प्रर्दशनी स्थल'** बना हुआ है !
+
+स्वामी जी प्रातः 4 बजे से पहले उठ जाया करते थे ! फिर 'सद्गुरु सर्वानन्द जी महाराज' की सेवा में दातुन, तोलिया, गर्म पानी आदि आवश्यक वस्तुएं पहले से ही तैयार करके रख देते थे ! सेवा कैसे करनी चाहिए ? ये इन महापुरुषों से सीखना चाहिए ! स्वामी जी सेवा में सदैव तत्पर रहते थे !
+
+स्वामी जी आदर्श व मर्यादा की साक्षात मूर्ति थे ! समय की पाबंदी का विशेष ध्यान रखते थे! उनका जीवन सरल व सादा था! वे सादे वस्त्र धारण करते व भोजन भी सादा ही खाते थे !
+
+स्वामी जी सदैव **'आचार्य उपासना'** को विशेष महत्व देते थे ! कहते थे- जैसे एक पेड़ की **'जड'** (मूल) को पानी देने से सारी टहनियाँ हरी-भरी हो जाती है! वैसे ही 'आचार्य श्री' की भक्ति करने से सबकी पूजा हो जातीं हैं! ये ही सबसे बड़ी गुरु भक्ति हैं। अतः "**आचार्य श्री सद्गुरु टेऊँराम जी महाराज**" की ही भक्ति-उपासना सभी को करनी चाहिए !
+
+स्वामी जी आचार्य श्री का महामन्त्र **सतनाम साक्षी** जपने पर विशेष जोर देते थे! गुरु मंत्र ही सर्वश्रेष्ठ है ! भक्तों को **'गुरु मंत्र'** देते समय आचार्य श्री की प्रतिमा देते थे और कहते थे तुम्हें इन्हीं का ही ध्यान- चिंतन करना है !
+
+ स्वामी जी की श्री गुरु दरबार के प्रति उनकी अनन्य निष्ठा थी ! गुरु दरबार की सेवा स्वयं करते थे और सभी से करवाते भी थे! पदासीन होने पर भी अपने आप को हमेशा **'गुरु दर'** का सेवादारी मानते थे !
+
+स्वामी जी सत्संग प्रारम्भ करने से पहले ये प्रार्थना- सद्गुरु सर्वानन्द हमें- अभय दान दीजिए...और फिर... जय जय-जय टेऊँराम स्वामी - कृपा करो प्रभु अंतर्यामी...से पूर्ण किया करते थे।
+
+स्वामी जी को रामायण, गीता, भागवत, उपनिषद, वेद आदि अनेक शास्त्रों का भरपूर ज्ञान था ! सभी को शास्त्र पढ़ने के लिये प्रेरित करते थे !
+
+स्वामी जी मे सादगी, समय की पाबन्दी, मर्यादा, निडरता, निर्भीकता, सेवाभाव, गुरुभक्ति, संतो से स्नेहभाव, गुरु समर्पण और 'आचार्य श्री' के प्रति निष्ठा आदि अनेक गुण विद्यमान थे !
+
+स्वामी जी अक्सर सिंधी बोली को बचाने के लिये कहते थे ! सिंधी बोली हमारी **'मातृ भाषा'** है! घर मे सभी से सिंधी में बात करो ! अपने धर्म व सिंधी बोली से प्यार करो ! उसकी रक्षा करो ! तभी हमारा सनातन धर्म व सिंधी बोली बचेगी !
+
+स्वामी जी सन- 1996 में कुछ संतो को साथ लेकर सिन्ध यात्रा करने गए थे ! वहां से **'सद्गुरु टेऊँराम बाबा जी'** की 'पावन जन्म स्थली- खंडू गांव' एवं 'श्री अमरापुर दरबार- टण्डा आदम' की 'पवित्र रज' साथ लाये थे ! उस **'पवित्र रज'** को वर्तमान श्री अमरापुर स्थान जयपुर में दर्शनों के लिए रखा गया है !
+
+स्वामी जी सनातन हिन्दू धर्म की रक्षा के हेतु **'जनेऊँ व चोटी'** धारण करने के लिये कहते थे ! इसी के साथ कहते थे कि हमारे सिंधी समुदाय के इष्टदेव **'भगवान श्री झूलेलाल जी'** है ! हमें उनकी पूजा अर्चना छोड़नी नही चाहिए ! चाहे हम किसी भी पंथ या सम्प्रदाय को क्यों न मानते हो !
+
+स्वामी जी **'पावन चैत्र मेले'** के शुभ अवसर पर सदैव कहते थे- मेले के मालिक - **आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज** है ! हम तो उनके दास व सेवक है !
+
+स्वामी जी 26 अगस्त 2000 शनिवार- एकादशी के दिन इस पंचभौतिक देह का त्याग कर ब्रह्म की ज्योत में लीन हो गए ! **'महाराज श्री'** के पार्थिव शरीर को तीर्थ नगरी हरिद्वार में **'जल समाधि'** प्रदान की गई !
+
+ऐसे मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज के पावन 'श्री चरणों' मे शत-शत नमन... कोटि-कोटि वन्दन...8:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज की गुरुगद्दी के चतुर्थ पीठाधीश्वर मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज\",\"url\":\"https://amrapurdarbar.in/article/swami-haridasram-ji-jeevan-parichay\",\"image\":\"https://amrapurdarbar.in/images/articles/swami-haridasram-ji-maharaj-3.jpeg\",\"author\":{\"@type\":\"Person\",\"name\":\"Prem Prakashi Sant Shri Mohanlal (Sant Monuram Ji)\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Amrapur Darbar\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://amrapurdarbar.in/images/logo.png\"}},\"datePublished\":\"2025-08-19\",\"dateModified\":\"2025-08-19\"}"}}],["$","$L10",null,{"enArticle":{"date":"19","year":"2025","month":"August","title":"आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज की गुरुगद्दी के चतुर्थ पीठाधीश्वर मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज","author":"monu_ram_sai_ji","image_url":"/images/articles/swami-haridasram-ji-maharaj-3.jpeg","article":"$11"},"hiArticle":{"date":"19","year":"2025","month":"August","title":"आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज की गुरुगद्दी के चतुर्थ पीठाधीश्वर मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज","author":"monu_ram_sai_ji","image_url":"/images/articles/swami-haridasram-ji-maharaj-3.jpeg","article":"$12"},"enAuthor":{"name":"Prem Prakashi Sant Shri Mohanlal (Sant Monuram Ji)","place":"Shri Amrapur Asthan, Jaipur","image_url":"/images/authors/monu-ram-sai-ji-icon.jpeg"},"hiAuthor":{"name":"प्रेम प्रकाशी संत श्री मोहनलाल (संत मोनूराम जी)","place":"श्री अमरापुर स्थान, जयपुर","image_url":"/images/authors/monu-ram-sai-ji-icon.jpeg"}}]]
+e:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज की गुरुगद्दी के चतुर्थ पीठाधीश्वर मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज | Amrapur Darbar"}],["$","meta","2",{"name":"description","content":"सद्गुरु स्वामी हरिदासराम जी महाराज का जन्म - सिन्धी तारीख - 13 वैशाख - पूर्णिमा - 30 मार्च 1930 (रविवार) के दिन - सिन्ध के 'घुन्डन' गाँव में हुआ था ! उनके पिताश"}],["$","link","3",{"rel":"canonical","href":"https://amrapurdarbar.in/article/swami-haridasram-ji-jeevan-parichay/"}],["$","meta","4",{"property":"og:title","content":"आचार्य सद्‌गुरु स्वामी टेऊँराम जी महाराज की गुरुगद्दी के चतुर्थ पीठाधीश्वर मर्यादामूर्ति सद्गुरु स्वामी हरिदासराम जी महाराज"}],["$","meta","5",{"property":"og:description","content":"सद्गुरु स्वामी हरिदासराम जी महाराज का जन्म - सिन्धी तारीख - 13 वैशाख - पूर्णिमा - 30 मार्च 1930 (रविवार) के दिन - सिन्ध के 'घुन्डन' गाँव में हुआ था ! उनके पिताश"}],["$","meta","6",{"property":"og:image","content":"https://amrapurdarbar.in/images/articles/swami-haridasram-ji-maharaj-3.jpeg"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Amrapur Darbar | Prem Prakash Ashram"}],["$","meta","10",{"name":"twitter:description","content":"Official Website of Prem Prakash Ashram"}],["$","meta","11",{"name":"twitter:image","content":"https://amrapurdarbar.in/images/articles/swami-teoonram-maharaj.jpeg"}],["$","link","12",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"48x48"}],["$","link","13",{"rel":"icon","href":"/icon.png?1ae7471ccc17878d","type":"image/png","sizes":"96x96"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?46f714231510fd30","type":"image/png","sizes":"180x180"}]]
+a:null

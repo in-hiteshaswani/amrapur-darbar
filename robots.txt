@@ -1,6 +1,7 @@
 # *
 User-agent: *
 Allow: /
+Disallow: /prayers
 
 # Host
 Host: https://amrapurdarbar.in

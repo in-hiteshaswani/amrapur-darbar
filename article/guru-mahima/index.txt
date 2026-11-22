@@ -1,0 +1,212 @@
+1:"$Sreact.fragment"
+2:I[3704,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],""]
+3:I[6535,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"ViewportProvider"]
+4:I[2686,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+5:I[5244,[],""]
+6:I[3866,[],""]
+7:I[6831,["479","static/chunks/795d4814-e52e2764bd9b6383.js","698","static/chunks/698-bc51e0f76bb5e031.js","28","static/chunks/28-29b60e0ea41f6b76.js","854","static/chunks/854-286be01fa5403f9a.js","177","static/chunks/app/layout-a4708f3359cfeb01.js"],"default"]
+9:I[6213,[],"OutletBoundary"]
+b:I[6213,[],"MetadataBoundary"]
+d:I[6213,[],"ViewportBoundary"]
+f:I[4835,[],""]
+:HL["/_next/static/media/388cf58c68f01c86-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/9781a6899c2d9862-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/media/a40b499ae980b7dc-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/css/59bbd0bf5e6d48ea.css","style"]
+:HL["/_next/static/css/9c1a9befb9896ce4.css","style"]
+0:{"P":null,"b":"gUatX8Rd0htQ_hnd2wPRS","p":"","c":["","article","guru-mahima",""],"i":false,"f":[[["",{"children":["article",{"children":[["slug","guru-mahima","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/59bbd0bf5e6d48ea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"name":"google","content":"notranslate"}],["$","meta",null,{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta",null,{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta",null,{"name":"apple-mobile-web-app-title","content":"Amrapur"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","$L2",null,{"strategy":"afterInteractive","src":"https://www.googletagmanager.com/gtag/js?id=G-94R8E50DE5"}],["$","$L2",null,{"id":"google-analytics","strategy":"afterInteractive","children":"\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-94R8E50DE5');\n        "}]]}],["$","body",null,{"className":"__className_1daeb3","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","div",null,{"className":"pageContent","children":["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L7",null,{}]]}]}]]}]]}],{"children":["article",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","guru-mahima","d"],["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","segmentPath":["children","article","children","$0:f:0:1:2:children:2:children:0","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9c1a9befb9896ce4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":"$La"}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","38OpMm7HrFyGuB3Zl7fRd",{"children":[["$","$Lb",null,{"children":"$Lc"}],["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]]}],false]],"m":"$undefined","G":["$f","$undefined"],"s":false,"S":true}
+10:I[3103,["698","static/chunks/698-bc51e0f76bb5e031.js","550","static/chunks/550-a5c7d2a6785d900c.js","225","static/chunks/app/article/%5Bslug%5D/page-b86a02cfdca7cfc4.js"],"default"]
+11:T2250,1008 Acharya Satguru Swami Teoonram Ji Maharaj, through his nectar-filled words of experience in the Prem Prakash Granth, presents the divine glory of the Guru in the form of couplets (dohas):
+
+**गुरु को कर तुम वंदना, श्रद्धा मन में धार ।
+कह टेऊँ इस जगत में, पाय पदार्थ चार ।।**
+
+One who reverently bows to the Guru with unwavering devotion in the heart, and sincerely serves the Guru — such a person easily attains the four fundamental goals of human life: Dharma (righteousness), Artha (wealth), Kama (desires), and Moksha (liberation). Guru devotion leads to holistic fulfillment.
+
+**गुरु ब्रह्मा गुरु विष्णु, है गुरु शेष महेश ।
+कह टेऊँ गुरु सूर्य शशि, है गुरु गौरी गणेश ।।**
+
+Describing the glory of the Guru, Acharya Teoonram Ji explains that when a disciple worships the Guru with full devotion, the Guru manifests in many divine forms: as Brahma to give wisdom, as Vishnu to preserve, as Shiva to destroy ignorance and negativity, as the Sun to illuminate knowledge, as the Moon to bestow cool serenity, and as Gauri and Ganesh to remove all obstacles and pain in the disciple's life.
+
+**ध्यान मूल गुरु मूरती, पूजा मूल गुरु पाद।
+मंत्र मूल गुरु वचन है, मुक्त्ति गुरु प्रसाद।।**
+
+For a true seeker, the Guru's divine image is the focus of meditation, His feet are the essence of worship, and His spoken words are the root of all mantras. Such sincere devotion to the Guru leads to liberation by the grace of the Guru — this is the secret path to freedom.
+
+**गुरु भक्ति से हीन जो, पढ़ता वेद पुरान ।
+कह टेऊँ सिंह सफल नहीं, कर्म धर्म इस्नान ।।**
+
+One who daily recites the Vedas and Puranas, lives a life of righteous action, and performs sacred pilgrimages — yet lacks Guru devotion — all his spiritual practices become fruitless. Acharya Teoonram Ji emphasizes that without devotion and service to the Guru, no ritual or scripture can lead to success or liberation.
+
+**कह टेऊँ संसार में, गुरु जैसा नहीं मीत।
+और मित्र सब स्वार्थी, बिन स्वार्थ गुरु नीत।।**
+
+Acharya Ji says — in this world, there is no friend like the Guru. Worldly friends often harbor some selfish motive, but the Guru is completely selfless. The Guru acts solely for the upliftment of the disciple's soul, not for any material or personal gain. His friendship is divine and eternal.
+
+**चिंतामणि गुरुदेव है, तांको सेवे जोय।
+दुख दरिद्रता दूर कर, सुख पावे जन सोय।।**
+
+The Guru is likened to a divine wish-fulfilling gem (Chintamani). Whoever sincerely serves the Guru is freed from sorrow and poverty, and gains true, lasting happiness. The selfless service to the Guru is the ultimate remedy to all suffering in life.
+
+**दीपक ले गुरु ज्ञान का, अविद्या तम कर दूर।
+कह टेऊँ प्रत्यक्ष लखो, जो सब घट भरपूर।।**
+
+Guru gives the lamp of knowledge that removes the darkness of ignorance. Acharya Ji says — this transformation can be directly experienced. The Guru's light fills every being. One who embraces the Guru's wisdom begins to see divine clarity within and around.
+
+**ब्रह्म निष्ठ ब्रह्म श्रोत्री, सदाचार युत होय।
+कह टेऊँ शिष्य हित चहे, सत्गुरु कहिये सोय।।**
+
+A true Satguru is one who is firmly established in Brahman, knowledgeable in scriptures, lives virtuously, and has unwavering concern for the disciple's well-being. Only such a spiritually elevated and compassionate master is worthy of being called a Satguru.
+
+**राग द्वेष जिसको नहीं, काम क्रोध अहंकार।
+सतगुरु सो पहचानिये, कह टेऊँ निर्धार।।**
+
+One who is free from attachment, hatred, desire, anger, and ego — recognize him as the true Satguru. Acharya Ji affirms — the true Guru remains unattached, serene, and divine in every action and word.
+
+**क्या गृही पुनि विरक्त क्या, ब्रहाज्ञान जिहें होय।
+कह टेऊँ सत् बोध दे, सत्गुरु कहिये सोय।।**
+
+Whether a householder or a renunciate — if one possesses divine wisdom and can awaken the disciple to the truth, Acharya Ji says — such a person should be regarded as a Satguru. What matters is realization, not external status.
+
+**सुरति लगे गुरु शब्द जिस, मन गुरु मूरत माहिं।
+कह टेऊँ कब ना लगे, यमपुर का दुख ताहिं।।**
+
+One whose awareness remains absorbed in the Guru's word, and whose mind is centered on the Guru's image — such a person, Acharya Ji says, is forever beyond the pain and suffering of the realm of death. Guru devotion grants spiritual fearlessness.
+
+**सत्संग से सत्गुरू मिले, सत्गुरू से निज ज्ञान !
+कह टेऊँ निज ज्ञान से, मिलहै पद निर्बान !!**
+
+Through satsang, one meets the Satguru; through the Guru, self-realization arises; and through that realization, liberation is attained. This is the divine chain of spiritual evolution described by Acharya Ji.
+
+**सत्गुरू बुद्धि के नैन में, डारे अंजन ज्ञान !
+कह टेऊँ तम भ्रम हर, दिखलावे भगवान !!**
+
+The Satguru applies the ointment of knowledge to the intellect's eyes. This clears the darkness of confusion, and Acharya Ji says — the divine becomes visible. The Guru removes illusion and reveals God within.
+
+**कह टेऊँ भगवान से, सत्गुरू अधिक पछान !
+कर्मों का फल देत हरि, गुरू दे मुक्ति दान !!**
+
+God rewards actions with corresponding fruits, but the Guru bestows liberation itself. Hence, Acharya Ji says — the Guru is even greater than God in terms of spiritual grace.
+
+**गुरू बिन रंग न लागहीं, गुरू बिन ज्ञान न होय !
+कह टेऊँ सत्गुरू बिना, मुक्ती न पावे कोय !!**
+
+Without the Guru, there can be no true devotion, no real wisdom, and no spiritual fulfillment. Acharya Ji declares — liberation is impossible without the grace of the Satguru.
+
+**पूरन सत्गुरू देव से, पूरन ले उपदेश !
+कह टेऊँ तिहं सुमर के, पाओ पूरन देश !!**
+
+One who receives complete guidance from the perfect Guru and remembers Him with sincerity — Acharya Ji says — such a soul attains the supreme, eternal realm of liberation.
+
+**सतगुरु मुझको दान दे, प्रेम भक्ति विश्वास !
+कह टेऊँ नित सुमति दे, सन्तन माहिं निवास !!**
+
+O Satguru, grant me the gifts of love, devotion, and faith. Teoonram Ji prays — bless me with noble wisdom daily and allow me to dwell among the saints.
+
+**सतगुरु तुम पूरण करो, मेरी यह अर्दास !
+कह टेऊँ मन में कभी, रहे न जग की आस !!**
+
+O Satguru, fulfill this prayer of mine — that no worldly desire ever arises in my heart. Let my only aspiration be spiritual peace and truth, says Teoonram Ji.
+
+**सतगुरु आत्मज्ञान दे, हरो देह अभिमान !
+कह टेॐ सब घट विषे, दिखलाओ भगवान !!**
+
+O Satguru, grant me the wisdom of the Self and remove this ego tied to the body. Teoonram Ji says — reveal to me the Divine in every being and every atom of existence.12:T361a,1008 आचार्य सद्गुरु स्वामी टेऊँराम जी महाराज अपनी अनुभव अमृतमयी वाणी प्रेम प्रकाश ग्रंथ की दोहावली भाग में गुरु महिमा को प्रतिपादित करते हुए कहते हैं:
+
+**गुरु को कर तुम वंदना, श्रद्धा मन में धार ।
+कह टेऊँ इस जगत में, पाय पदार्थ चार ।।**
+
+जो व्यक्ति अपने मन में श्रद्धा रखकर गुरु का वंदन (सम्मान) करता है, उनकी सेवा करता है — वह इस संसार के चार पुरुषार्थ: धर्म, अर्थ, काम और मोक्ष को सहजता से प्राप्त कर लेता है। गुरु की भक्ति से जीवन के सभी लक्ष्यों की पूर्ति संभव हो जाती है।
+
+**गुरु ब्रह्मा गुरु विष्णु, है गुरु शेष महेश ।
+कह टेऊँ गुरु सूर्य शशि, है गुरु गौरी गणेश ।।**
+
+गुरु की महिमा बताते हुए आचार्य टेऊँराम जी कहते हैं कि जब शिष्य पूर्ण निष्ठा के साथ गुरु भक्ति करता है, तब गुरु कभी ब्रह्मा बनकर सृष्टि का ज्ञान देते हैं, कभी विष्णु बनकर पालन करते हैं, कभी महेश (शिव) बनकर विनाशकारी दोषों को हरते हैं। वे सूर्य बनकर ज्ञान का प्रकाश फैलाते हैं, चंद्र बनकर शीतलता देते हैं और गौरी-गणेश स्वरूप बनकर भक्त के समस्त दुखों का नाश करते हैं।
+
+**ध्यान मूल गुरु मूरती, पूजा मूल गुरु पाद।
+मंत्र मूल गुरु वचन है, मुक्त्ति गुरु प्रसाद।।**
+
+सच्चा साधक ध्यान में गुरु के दिव्य स्वरूप को रखता है, पूजा में उनके चरणों को वंदन करता है और अपने जीवन में गुरु के वचनों को ही मंत्र मानता है। इस प्रकार की गुरु श्रद्धा रखने वाला शिष्य, गुरु की कृपा से मुक्ति रूपी फल को प्राप्त कर लेता है। यही रहस्य है।
+
+**गुरु भक्ति से हीन जो, पढ़ता वेद पुरान ।
+कह टेऊँ सिंह सफल नहीं, कर्म धर्म इस्नान ।।**
+
+जो मनुष्य वेद, पुराण, ग्रन्थ आदि नित्य पढ़ता हो, कर्म और धर्म के अनुसार जीवन यापन करता हो, तीर्थों में जाकर इस्नान करता हो — परंतु यदि वह गुरु भक्ति नहीं करता, तो उसके सारे धार्मिक कार्य निष्फल हो जाते हैं। आचार्य जी कहते हैं कि केवल गुरु भक्ति और सेवा ही उन कर्मों को सार्थक बना सकती है।
+
+**कह टेऊँ संसार में, गुरु जैसा नहीं मीत।
+और मित्र सब स्वार्थी, बिन स्वार्थ गुरु नीत।।**
+
+आचार्य जी कहते हैं कि इस संसार में गुरु से बड़ा कोई सच्चा मित्र नहीं है। सांसारिक मित्र किसी न किसी स्वार्थ से संबंध रखते हैं, परंतु गुरु पूर्णतः निःस्वार्थ होता है। वह शिष्य के कल्याण के लिए ही कार्य करता है। गुरु की मित्रता आत्मा के हित में होती है, न कि शरीर या भौतिक लाभ के लिए।
+
+**चिंतामणि गुरुदेव है, तांको सेवे जोय।
+दुख दरिद्रता दूर कर, सुख पावे जन सोय।।**
+
+गुरुदेव को 'चिंतामणि' — अर्थात् इच्छापूर्ति रत्न कहा गया है। जो भी व्यक्ति सच्चे भाव से गुरु की सेवा करता है, वह अपने जीवन के सभी दुखों और दरिद्रता से मुक्त हो जाता है और स्थायी सुख की प्राप्ति करता है। गुरु की सेवा ही हर पीड़ा का समाधान है।
+
+**दीपक ले गुरु ज्ञान का, अविद्या तम कर दूर।
+कह टेऊँ प्रत्यक्ष लखो, जो सब घट भरपूर।।**
+
+गुरु ज्ञानरूपी दीपक देते हैं, जिससे अज्ञानता का अंधकार समाप्त हो जाता है। आचार्य जी कहते हैं कि यह प्रभाव प्रत्यक्ष देखा जा सकता है — गुरु का प्रकाश प्रत्येक जीव के भीतर व्याप्त होता है। जो गुरु के ज्ञान से जुड़ता है, वह स्पष्ट रूप से आत्मप्रकाश देखता है।
+
+**ब्रह्म निष्ठ ब्रह्म श्रोत्री, सदाचार युत होय।
+कह टेऊँ शिष्य हित चहे, सत्गुरु कहिये सोय।।**
+
+जो व्यक्ति ब्रह्म में स्थित हो, वेदों का ज्ञाता हो, सदाचारी हो और शिष्य के हित की भावना रखे — वही सच्चा सतगुरु होता है। गुरु का उद्देश्य केवल शिष्य के कल्याण में होना चाहिए, तभी वह सतगुरु कहलाता है।
+
+**राग द्वेष जिसको नहीं, काम क्रोध अहंकार।
+सतगुरु सो पहचानिये, कह टेऊँ निर्धार।।**
+
+जिस गुरु के भीतर राग-द्वेष, काम, क्रोध और अहंकार न हो, वही सच्चा सतगुरु है। आचार्य जी कहते हैं कि ऐसे गुरु की पहचान स्पष्ट है — वे निर्लिप्त, शांत और दिव्य होते हैं।
+
+**क्या गृही पुनि विरक्त क्या, ब्रहाज्ञान जिहें होय।
+कह टेऊँ सत् बोध दे, सत्गुरु कहिये सोय।।**
+
+गुरु गृहस्थ हो या सन्यासी, यदि उसमें ब्रह्मज्ञान है और वह शिष्य को सत्य का बोध कराने में सक्षम है, तो वह सतगुरु कहलाने योग्य है। स्थिति नहीं, चेतना महत्त्वपूर्ण है।
+
+**सुरति लगे गुरु शब्द जिस, मन गुरु मूरत माहिं।
+कह टेऊँ कब ना लगे, यमपुर का दुख ताहिं।।**
+
+जिस शिष्य की चेतना गुरु के शब्दों में लगी हो और मन गुरु के रूप में रमा हो — वह यमराज के दुखों से सदा सुरक्षित रहता है। गुरु की भक्ति उसे मृत्यु के भय से भी मुक्त कर देती है।
+
+**सत्संग से सत्गुरू मिले, सत्गुरू से निज ज्ञान !
+कह टेऊँ निज ज्ञान से, मिलहै पद निर्बान !!**
+
+सत्संग के माध्यम से सतगुरु की प्राप्ति होती है, सतगुरु से आत्मज्ञान और आत्मज्ञान से मोक्ष प्राप्त होता है। यह मुक्ति की श्रृंखला है।
+
+**सत्गुरू बुद्धि के नैन में, डारे अंजन ज्ञान !
+कह टेऊँ तम भ्रम हर, दिखलावे भगवान !!**
+
+सतगुरु बुद्धि रूपी आंखों में ज्ञान रूपी अंजन (काजल) लगाते हैं, जिससे अज्ञान रूपी अंधकार दूर होता है और आत्मा को भगवान के साक्षात दर्शन होते हैं।
+
+**कह टेऊँ भगवान से, सत्गुरू अधिक पछान !
+कर्मों का फल देत हरि, गुरू दे मुक्ति दान !!**
+
+भगवान केवल कर्मों का फल देते हैं, परंतु सतगुरु मोक्ष का वरदान देते हैं। इसलिए आचार्य जी कहते हैं — सतगुरु की पहचान भगवान से भी बढ़कर है।
+
+**गुरू बिन रंग न लागहीं, गुरू बिन ज्ञान न होय !
+कह टेऊँ सत्गुरू बिना, मुक्ती न पावे कोय !!**
+
+गुरु के बिना सच्चा प्रेम, भक्ति और आत्मज्ञान संभव नहीं। सतगुरु के बिना कोई भी आत्मा मुक्ति को प्राप्त नहीं कर सकती।
+
+**पूरन सत्गुरू देव से, पूरन ले उपदेश !
+कह टेऊँ तिहं सुमर के, पाओ पूरन देश !!**
+
+जो शिष्य पूर्ण सतगुरु से सम्पूर्ण उपदेश लेकर सच्चे मन से स्मरण करता है, वह अंततः पूर्ण परमधाम (मोक्ष) को प्राप्त करता है।
+
+**सतगुरु मुझको दान दे, प्रेम भक्ति विश्वास !
+कह टेऊँ नित सुमति दे, सन्तन माहिं निवास !!**
+
+हे सतगुरु! मुझे प्रेम, भक्ति और विश्वास का वरदान दीजिए। मुझे सदैव शुभ बुद्धि दीजिए और संतों की संगति में बनाए रखिए।
+
+**सतगुरु तुम पूरण करो, मेरी यह अर्दास !
+कह टेऊँ मन में कभी, रहे न जग की आस !!**
+
+हे पूरण सतगुरु! मेरी यह प्रार्थना स्वीकार करें कि मेरे मन में कभी भी सांसारिक वस्तुओं की लालसा न रहे। केवल आत्मिक शांति ही लक्ष्य हो।
+
+**सतगुरु आत्मज्ञान दे, हरो देह अभिमान !
+कह टेॐ सब घट विषे, दिखलाओ भगवान !!**
+
+हे सतगुरु! मुझे आत्मज्ञान दीजिए और इस देह के अहंकार को दूर कीजिए। हर प्राणी और वस्तु में मुझे भगवान का दर्शन कराइए।8:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Glory of the Guru: Composed by Satguru Swami Teoonram Ji Maharaj\",\"url\":\"https://amrapurdarbar.in/article/guru-mahima\",\"image\":\"https://amrapurdarbar.in/images/articles/guru-mahima.jpeg\",\"author\":{\"@type\":\"Person\",\"name\":\"\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Amrapur Darbar\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://amrapurdarbar.in/images/logo.png\"}},\"datePublished\":\"2025-07-10\",\"dateModified\":\"2025-07-10\"}"}}],["$","$L10",null,{"enArticle":{"date":"10","year":"2025","month":"July","title":"Glory of the Guru: Composed by Satguru Swami Teoonram Ji Maharaj","author":"","image_url":"/images/articles/guru-mahima.jpeg","article":"$11"},"hiArticle":{"date":"10","year":"2025","month":"July","title":"गुरु महिमा: सद्‌गुरु स्वामी टेऊँराम जी महाराज द्वारा रचित","author":"","image_url":"/images/articles/guru-mahima.jpeg","article":"$12"},"enAuthor":null,"hiAuthor":null}]]
+e:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"Glory of the Guru: Composed by Satguru Swami Teoonram Ji Maharaj | Amrapur Darbar"}],["$","meta","2",{"name":"description","content":"1008 Acharya Satguru Swami Teoonram Ji Maharaj, through his nectar-filled words of experience in the Prem Prakash Granth, presents the divine glory of the Guru "}],["$","link","3",{"rel":"canonical","href":"https://amrapurdarbar.in/article/guru-mahima/"}],["$","meta","4",{"property":"og:title","content":"Glory of the Guru: Composed by Satguru Swami Teoonram Ji Maharaj"}],["$","meta","5",{"property":"og:description","content":"1008 Acharya Satguru Swami Teoonram Ji Maharaj, through his nectar-filled words of experience in the Prem Prakash Granth, presents the divine glory of the Guru "}],["$","meta","6",{"property":"og:image","content":"https://amrapurdarbar.in/images/articles/guru-mahima.jpeg"}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Amrapur Darbar | Prem Prakash Ashram"}],["$","meta","10",{"name":"twitter:description","content":"Official Website of Prem Prakash Ashram"}],["$","meta","11",{"name":"twitter:image","content":"https://amrapurdarbar.in/images/articles/swami-teoonram-maharaj.jpeg"}],["$","link","12",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"48x48"}],["$","link","13",{"rel":"icon","href":"/icon.png?1ae7471ccc17878d","type":"image/png","sizes":"96x96"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?46f714231510fd30","type":"image/png","sizes":"180x180"}]]
+a:null
