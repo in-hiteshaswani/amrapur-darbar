@@ -1,17 +1,4 @@
 [
-  { "place": "Kota", "event": "", "date": "22 - 24\nNovember" },
-  { "place": "Bhawani Mandi", "event": "", "date": "25\nNovember" },
-  {
-    "place": "Mandsaur, Pipliya Mandi",
-    "event": "",
-    "date": "26 - 27\nNovember"
-  },
-  { "place": "Neemuch", "event": "", "date": "28 November\n(Morning)" },
-  { "place": "Bhilwara", "event": "", "date": "28 November\n(Evening)" },
-  { "place": "Jaipur", "event": "", "date": "29 - 30\nNovember" },
-  { "place": "Haridwar", "event": "", "date": "1 - 2\nDecember" },
-  { "place": "Gadaipur, Delhi", "event": "", "date": "3 December\n(Evening)" },
-  { "place": "Delhi", "event": "Mela", "date": "4 - 6\nDecember" },
   { "place": "Gorakhpur", "event": "Travel", "date": "7\nDecember" },
   { "place": "Gorakhpur", "event": "", "date": "8\nDecember" },
   { "place": "Ayodhya", "event": "", "date": "9\nDecember" },
