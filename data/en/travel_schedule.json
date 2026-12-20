@@ -1,13 +1,4 @@
 [
-  { "place": "Gorakhpur", "event": "Travel", "date": "7\nDecember" },
-  { "place": "Gorakhpur", "event": "", "date": "8\nDecember" },
-  { "place": "Ayodhya", "event": "", "date": "9\nDecember" },
-  { "place": "Banaras", "event": "", "date": "10 - 12\nDecember" },
-  { "place": "Prayagraj", "event": "", "date": "13 - 14\nDecember" },
-  { "place": "Lucknow", "event": "", "date": "15 - 16\nDecember" },
-  { "place": "Kanpur", "event": "", "date": "17 - 18\nDecember" },
-  { "place": "", "event": "Travel", "date": "19\nDecember" },
-  { "place": "Jaipur", "event": "", "date": "20\nDecember" },
   { "place": "Jaipur", "event": "", "date": "21\nDecember" },
   { "place": "", "event": "Travel", "date": "22\nDecember" },
   { "place": "Surat", "event": "", "date": "23 - 25\nDecember" },
