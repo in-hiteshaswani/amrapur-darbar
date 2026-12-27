@@ -1,0 +1,24 @@
+[
+  {
+    "id": "amrapur-satsang-bhajan-1",
+    "title": "अमरापुर दरबार सत्संग भजन",
+    "artist": "अमरापुर दरबार",
+    "category": "bhajan",
+    "categoryLabel": "भजन",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bmToxsj5UcI",
+    "duration": "",
+    "description": "श्री अमरापुर दरबार, जयपुर में आयोजित सत्संग का मधुर एवं भक्तिमय भजन।",
+    "featured": true
+  },
+  {
+    "id": "amrapur-satsang-bhajan-2",
+    "title": "सतगुरु महिमा भजन",
+    "artist": "अमरापुर दरबार",
+    "category": "bhajan",
+    "categoryLabel": "भजन",
+    "youtubeUrl": "https://www.youtube.com/watch?v=iqON6cXD0oU",
+    "duration": "",
+    "description": "सतगुरु की दिव्य कृपा एवं शिक्षाओं का गुणगान करने वाला भक्तिमय भजन।",
+    "featured": false
+  }
+]
