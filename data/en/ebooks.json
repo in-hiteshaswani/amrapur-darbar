@@ -90,6 +90,15 @@
     "book_url": "/ebooks/satguru-swami-teoonram-ji-maharaj-40-jeevan-prasang.pdf"
   },
   {
+    "date": "02",
+    "year": "2027",
+    "month": "January",
+    "title": "40 Divine Incidents from the Life of Satguru Swami Teoonram Ji Maharaj (Illustrated)",
+    "author": "monu_ram_sai_ji",
+    "image_url": "/images/ebooks/satguru-swami-teoonram-ji-maharaj-40-jeevan-prasang-pictures.png",
+    "book_url": "/ebooks/satguru-swami-teoonram-ji-maharaj-40-jeevan-prasang-pictures.pdf"
+  },
+  {
     "date": "2",
     "year": "2025",
     "month": "August",
@@ -205,6 +214,24 @@
     "author": "satguru_teoonram_ji",
     "image_url": "/images/ebooks/kavitavali-chhandavali.png",
     "book_url": "/ebooks/kavitavali-chhandavali.pdf"
+  },
+  {
+    "date": "02",
+    "year": "2027",
+    "month": "January",
+    "title": "Prem Prakash Sandesh (September - October 2026)",
+    "author": "",
+    "image_url": "/images/ebooks/prem-prakash-sandesh-sep-oct-2026.png",
+    "book_url": "/ebooks/prem-prakash-sandesh-sep-oct-2026.pdf"
+  },
+  {
+    "date": "02",
+    "year": "2027",
+    "month": "January",
+    "title": "Prem Prakash Sandesh (August 2026)",
+    "author": "",
+    "image_url": "/images/ebooks/prem-prakash-sandesh-aug-2026.png",
+    "book_url": "/ebooks/prem-prakash-sandesh-aug-2026.pdf"
   },
   {
     "date": "08",

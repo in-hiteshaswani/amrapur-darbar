@@ -90,6 +90,15 @@
     "book_url": "/ebooks/satguru-swami-teoonram-ji-maharaj-40-jeevan-prasang.pdf"
   },
   {
+    "date": "02",
+    "year": "2027",
+    "month": "January",
+    "title": "सद्‌गुरु स्वामी टेऊँराम जी महाराज के जीवन से जुड़े 40 पावन प्रसंग (सचित्र)",
+    "author": "monu_ram_sai_ji",
+    "image_url": "/images/ebooks/satguru-swami-teoonram-ji-maharaj-40-jeevan-prasang-pictures.png",
+    "book_url": "/ebooks/satguru-swami-teoonram-ji-maharaj-40-jeevan-prasang-pictures.pdf"
+  },
+  {
     "date": "2",
     "year": "2025",
     "month": "August",
@@ -205,6 +214,24 @@
     "author": "satguru_teoonram_ji",
     "image_url": "/images/ebooks/kavitavali-chhandavali.png",
     "book_url": "/ebooks/kavitavali-chhandavali.pdf"
+  },
+  {
+    "date": "02",
+    "year": "2027",
+    "month": "January",
+    "title": "प्रेम प्रकाश सन्देश (सितम्बर - अक्टूबर 2026)",
+    "author": "",
+    "image_url": "/images/ebooks/prem-prakash-sandesh-sep-oct-2026.png",
+    "book_url": "/ebooks/prem-prakash-sandesh-sep-oct-2026.pdf"
+  },
+  {
+    "date": "02",
+    "year": "2027",
+    "month": "January",
+    "title": "प्रेम प्रकाश सन्देश (अगस्त 2026)",
+    "author": "",
+    "image_url": "/images/ebooks/prem-prakash-sandesh-aug-2026.png",
+    "book_url": "/ebooks/prem-prakash-sandesh-aug-2026.pdf"
   },
   {
     "date": "11",
